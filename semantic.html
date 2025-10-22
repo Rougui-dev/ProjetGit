@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <a href="index.html">Accueil</a>
+        </nav>
+    </header>
+    <main>
+        <h1>Bienvenue sur notre page</h1>
+        <a href="semantic.html"></a>
+        <!--Formulaire-->
+        <section>
+            <form action="">
+                <label for="pre">Prénom</label>
+                <input type="text" name="prenom" id="pre"  minlength="3" maxlength="10" required>
+                <br><br>
+                <label for="nom">Nom</label>
+                <input type="text" name="nom" id="nom">
+                <br><br>
+                <label for="age">Age</label>
+                <input type="number" name="age" id="age" min="1" max="10">
+                <br><br>
+                <label for="email">Email</label>
+                <input type="email" name="email" id="email">
+                <br><br>
+                <label for="password">Mot de passe</label>
+                <input type="password" name="password" id="password">
+                <br><br>
+                <label for="date">Date</label>
+                <input type="date" name="date" id="date">
+                <br><br>
+                <label for="tel">Tel</label>
+                <input type="tel" name="tel" id="tel">
+                <br><br>
+                <label for="password">Mot de passe</label>
+                <input type="password" name="password" id="password">
+                <br><br>
+                <label for="date">Date</label>
+                <input type="date" name="date" id="date">
+                <br><br>
+                <label for="idcard">carte grise</label>
+                <input type="file" name="idcard" id="idcard">
+                <br><br>
+                <label for="message">Message</label>
+                <textarea name="message" id="message"></textarea>
+                <br><br>
+                <input type="checkbox" name="conditions" id="conditions">
+                <label for="conditions">accepter les conditions d'utilisation</label>
+                <br><br>
+                <input type="radio" name="sexe" id="sexe" >
+                <label for="sexe">Féminin</label>
+                <input type="radio" name="sexe" id="sexe" >
+                <label for="sexe">Masculin</label>
+                <br><br>
+                <!--Liste déroulante-->
+                <label for="profession">Profession</label>
+                <select name="profession" id="profession">
+                    <option value="informaticien">Informaticien</option>
+                    <option value="Web">Web</option>
+                    <option value="chanteur">Chanteur</option>
+                    <option value="mobile">Mobile</option>
+                </select>
+                 <br><br>
+                 <label for="couleur">Couleur</label>
+                 <input type="color" name="color" id="color">
+                <br><br>
+                <input type="submit" value="Soumettre">
+                <input type="reset" value="Annuler">
+            </form>
+        </section>
+    </main>
+    <footer>
+
+    </footer>
+</body>
+
+</html>
